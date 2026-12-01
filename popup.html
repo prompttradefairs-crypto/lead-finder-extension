@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lead Finder</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+<header><div class="logo">LF</div><div><h1>Lead Finder</h1><p>DataX-style business lead capture</p></div></header>
+<main>
+<section class="panel">
+<label for="keyword">Business keyword</label><input id="keyword" placeholder="e.g. Solar energy manufacturers">
+<label for="location">City / country</label><input id="location" placeholder="e.g. Chennai, India">
+<div class="label">Search sources</div><div class="checks">
+<label><input type="checkbox" value="Google" checked> Google</label>
+<label><input type="checkbox" value="Instagram" checked> Instagram</label>
+<label><input type="checkbox" value="Facebook" checked> Facebook</label>
+<label><input type="checkbox" value="LinkedIn" checked> LinkedIn</label></div>
+<button id="search" class="primary">Open search pages</button>
+<p class="hint">Searches open in tabs. Review a public business page, then capture its visible details.</p>
+</section>
+<section class="panel"><div class="row"><h2>Capture current page</h2><span id="count" class="count">0 saved</span></div>
+<button id="capture" class="secondary">Capture visible business details</button><div id="status" class="status">Ready.</div></section>
+<section class="panel"><div class="row"><h2>Saved leads</h2><button id="clear" class="textbtn">Clear all</button></div>
+<div id="leads" class="leads"><p class="empty">No leads captured yet.</p></div>
+<button id="export" class="export">Export CSV for Excel</button></section>
+<footer>Only captures visible information after your action. No private-data scraping or login bypass.</footer>
+</main><script src="popup.js"></script></body></html>

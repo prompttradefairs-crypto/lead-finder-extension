@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Lead Finder - DataX Style",
+  "version": "1.0.0",
+  "description": "User-initiated capture of publicly visible business details from pages you visit.",
+  "action": {"default_popup": "popup.html", "default_title": "Lead Finder"},
+  "permissions": ["activeTab", "scripting", "storage", "downloads"],
+  "host_permissions": [
+    "https://www.google.com/*",
+    "https://www.instagram.com/*",
+    "https://www.facebook.com/*",
+    "https://www.linkedin.com/*"
+  ]
+}
